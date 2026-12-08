@@ -1,0 +1,15 @@
+/home/cedrick/Documents/Itelec2/Week3_Prototype/bin/Debug/net8.0-windows/Week3_Prototype
+/home/cedrick/Documents/Itelec2/Week3_Prototype/bin/Debug/net8.0-windows/Week3_Prototype.deps.json
+/home/cedrick/Documents/Itelec2/Week3_Prototype/bin/Debug/net8.0-windows/Week3_Prototype.runtimeconfig.json
+/home/cedrick/Documents/Itelec2/Week3_Prototype/bin/Debug/net8.0-windows/Week3_Prototype.dll
+/home/cedrick/Documents/Itelec2/Week3_Prototype/bin/Debug/net8.0-windows/Week3_Prototype.pdb
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.GeneratedMSBuildEditorConfig.editorconfig
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.AssemblyInfoInputs.cache
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.AssemblyInfo.cs
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.csproj.CoreCompileInputs.cache
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.sourcelink.json
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.dll
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/refint/Week3_Prototype.dll
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.pdb
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/Week3_Prototype.genruntimeconfig.cache
+/home/cedrick/Documents/Itelec2/Week3_Prototype/obj/Debug/net8.0-windows/ref/Week3_Prototype.dll
